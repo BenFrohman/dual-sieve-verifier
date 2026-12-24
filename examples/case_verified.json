@@ -1,0 +1,79 @@
+{
+  "candidate": {
+    "id": "alpha",
+    "kind": "residual_hodge_class",
+    "statement": "Fixture claim: the candidate passes a sufficient constructive certificate and a complete formal gate."
+  },
+  "case_id": "case-verified",
+  "domain": "hodge_residual_classes",
+  "formal": {
+    "axiom_audit_passed": true,
+    "build_evidence": {
+      "kind": "ci_run",
+      "reference": "example-ci-run-fixture",
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "claimed_level": "formally_verified",
+    "correspondence_verified": true,
+    "lean_commit": "0123456789abcdef0123456789abcdef01234567",
+    "lean_repo": "https://github.com/BenFrohman/Hodge-Dual-Sieve",
+    "lean_status": "kernel_checked",
+    "semantics_lock": true,
+    "sorry_free": true
+  },
+  "provenance": {
+    "notes": "Illustrative workflow fixture only; asserts no mathematical result.",
+    "source": "BenFrohman/Hodge-Dual-Sieve paper/dual_sieve_hodge.tex"
+  },
+  "schema": "gbs.dual-sieve-case.v1",
+  "sieve_a": {
+    "checks": [
+      {
+        "description": "Certificate I: locality pruning (support constraints)",
+        "evidence": [
+          "fixture: support constraint not met"
+        ],
+        "id": "certificate_I_locality_pruning",
+        "required": true,
+        "status": "fail",
+        "witness": null
+      },
+      {
+        "description": "Certificate II: finite-order return (discrete monodromy of finite order)",
+        "evidence": [],
+        "id": "certificate_II_finite_order_return",
+        "required": true,
+        "status": "inconclusive",
+        "witness": null
+      },
+      {
+        "description": "Certificate III: coarse-graining projection (stated for K3^[2]-type hyperkahler fourfolds)",
+        "evidence": [
+          "fixture: archived cycle witness record"
+        ],
+        "id": "certificate_III_coarse_graining",
+        "required": true,
+        "status": "pass",
+        "witness": "fixture witness: finite algebraic data (Y, Gamma, E, {q_j, P_j})"
+      }
+    ],
+    "name": "Sieve A: constructive certificates (sufficient conditions for algebraicity)",
+    "pass_rule": "any"
+  },
+  "sieve_b": {
+    "checks": [
+      {
+        "description": "Non-constructive obstruction or counterexample search restricted to F(X)",
+        "evidence": [
+          "fixture: remainder obstruction search found nothing"
+        ],
+        "id": "obstruction_search_remainder",
+        "status": "no_obstruction",
+        "verified": false
+      }
+    ],
+    "name": "Sieve B: obstruction / falsification search on the irreducible remainder F(X)",
+    "restricted_to_remainder": true
+  },
+  "title": "Formally gated constructive verification (fixture)"
+}

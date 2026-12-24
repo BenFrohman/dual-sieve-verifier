@@ -1,0 +1,69 @@
+{
+  "candidate": {
+    "id": "alpha",
+    "kind": "residual_hodge_class",
+    "statement": "The residual class alpha in R^p(X) is algebraic."
+  },
+  "case_id": "hodge-residual-class-starter",
+  "domain": "hodge_residual_classes",
+  "formal": {
+    "axiom_audit_passed": false,
+    "build_evidence": null,
+    "claimed_level": "none",
+    "correspondence_verified": false,
+    "lean_commit": null,
+    "lean_repo": "https://github.com/BenFrohman/Hodge-Dual-Sieve",
+    "lean_status": "skeleton",
+    "semantics_lock": false,
+    "sorry_free": false
+  },
+  "provenance": {
+    "notes": "HodgeDualSieve.lean is a placeholder skeleton; the certificates are not formalized there.",
+    "source": "BenFrohman/Hodge-Dual-Sieve paper/dual_sieve_hodge.tex"
+  },
+  "schema": "gbs.dual-sieve-case.v1",
+  "sieve_a": {
+    "checks": [
+      {
+        "description": "Certificate I: locality pruning (support constraints)",
+        "evidence": [],
+        "id": "certificate_I_locality_pruning",
+        "required": true,
+        "status": "not_run",
+        "witness": null
+      },
+      {
+        "description": "Certificate II: finite-order return (discrete monodromy of finite order)",
+        "evidence": [],
+        "id": "certificate_II_finite_order_return",
+        "required": true,
+        "status": "not_run",
+        "witness": null
+      },
+      {
+        "description": "Certificate III: coarse-graining projection (stated for K3^[2]-type hyperkahler fourfolds)",
+        "evidence": [],
+        "id": "certificate_III_coarse_graining",
+        "required": true,
+        "status": "not_run",
+        "witness": null
+      }
+    ],
+    "name": "Sieve A: constructive certificates (sufficient conditions for algebraicity)",
+    "pass_rule": "any"
+  },
+  "sieve_b": {
+    "checks": [
+      {
+        "description": "Non-constructive obstruction or counterexample search restricted to F(X)",
+        "evidence": [],
+        "id": "obstruction_search_remainder",
+        "status": "not_run",
+        "verified": false
+      }
+    ],
+    "name": "Sieve B: obstruction / falsification search on the irreducible remainder F(X)",
+    "restricted_to_remainder": true
+  },
+  "title": "Residual Hodge class: dual-sieve starter case"
+}

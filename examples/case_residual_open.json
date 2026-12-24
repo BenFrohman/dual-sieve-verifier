@@ -1,0 +1,73 @@
+{
+  "candidate": {
+    "id": "alpha",
+    "kind": "residual_hodge_class",
+    "statement": "Fixture claim: the candidate residual class is algebraic."
+  },
+  "case_id": "case-residual-open",
+  "domain": "hodge_residual_classes",
+  "formal": {
+    "axiom_audit_passed": false,
+    "build_evidence": null,
+    "claimed_level": "none",
+    "correspondence_verified": false,
+    "lean_commit": null,
+    "lean_repo": "https://github.com/BenFrohman/Hodge-Dual-Sieve",
+    "lean_status": "skeleton",
+    "semantics_lock": false,
+    "sorry_free": false
+  },
+  "provenance": {
+    "notes": "Illustrative workflow fixture only; asserts no mathematical result.",
+    "source": "BenFrohman/Hodge-Dual-Sieve paper/dual_sieve_hodge.tex"
+  },
+  "schema": "gbs.dual-sieve-case.v1",
+  "sieve_a": {
+    "checks": [
+      {
+        "description": "Certificate I: locality pruning (support constraints)",
+        "evidence": [
+          "fixture: support constraint not met"
+        ],
+        "id": "certificate_I_locality_pruning",
+        "required": true,
+        "status": "fail",
+        "witness": null
+      },
+      {
+        "description": "Certificate II: finite-order return (discrete monodromy of finite order)",
+        "evidence": [],
+        "id": "certificate_II_finite_order_return",
+        "required": true,
+        "status": "inconclusive",
+        "witness": null
+      },
+      {
+        "description": "Certificate III: coarse-graining projection (stated for K3^[2]-type hyperkahler fourfolds)",
+        "evidence": [],
+        "id": "certificate_III_coarse_graining",
+        "required": true,
+        "status": "not_run",
+        "witness": null
+      }
+    ],
+    "name": "Sieve A: constructive certificates (sufficient conditions for algebraicity)",
+    "pass_rule": "any"
+  },
+  "sieve_b": {
+    "checks": [
+      {
+        "description": "Non-constructive obstruction or counterexample search restricted to F(X)",
+        "evidence": [
+          "fixture: candidate obstruction awaiting independent check"
+        ],
+        "id": "obstruction_search_remainder",
+        "status": "obstruction_found",
+        "verified": false
+      }
+    ],
+    "name": "Sieve B: obstruction / falsification search on the irreducible remainder F(X)",
+    "restricted_to_remainder": true
+  },
+  "title": "Neither sieve closes the case (fixture)"
+}
